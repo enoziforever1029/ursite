@@ -1,0 +1,413 @@
+/*setup below*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');  /*montserrat - normal text*/
+@import url('https://fonts.googleapis.com/css2?family=Dynalight&display=swap'); /*dynalight - cursive*/
+* {box-sizing: border-box;}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body { 
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(../Images/bg.png);
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Montserrat", sans-serif;
+    font-style: normal;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/*header styles below*/
+
+.header {
+    overflow: hidden;
+    background-color: #050a30;
+    padding: 1vw;
+    transition: all 100ms ease-out;
+}
+
+.header a {
+    color: white;
+    text-align: center;
+    padding: .8vw;
+    text-decoration: none;
+    font-size: 1vw; 
+    border-radius: .5vw;
+    letter-spacing: .1vw;
+    margin-right: .5vw;
+    transition: all 100ms ease-out;
+}
+
+.nohighlight {
+    padding-top: 0.8vw;
+}
+
+.header a:not(.nohighlight):not(.footer-div):hover, .header button:hover{
+    background-color: #c8d0e1;
+    color: black;
+}
+
+.header a.active, .header button.active{
+    background-color: white;
+    color: black;
+}
+
+.responsiveLinks button.active {
+    background-color: white;
+    color: black;
+}
+
+.dropdown-content a.active {
+    background-color: #050a30;
+    color: #ddd;
+}
+
+h3{
+    font-size: 1.1vw;
+    font-weight: bold;
+    text-align: left;
+    letter-spacing: .3vw;
+    margin: 0;
+    padding: 0;
+    line-height: 1.8vw;
+}
+
+.icon{
+    width:auto; 
+    height:5.2vw;
+    content: url(../Images/logos/urs.png);
+    margin-right: 1.4vw;
+}
+
+.header-left {
+    float: left;
+    display: flex;
+    justify-items: left;
+    margin-left: 2vw;
+}
+
+.header-right {
+    float: right;
+    padding: 0;
+    display: flex;
+    padding-top: 1vw;
+}
+
+.dropdown button{
+    display: block;
+    color: white;
+    background-color: #050a30;
+    border:none;
+    text-align: center;
+    font-family: Montserrat;
+    padding: .8vw;
+    font-size: 1vw; 
+    border-radius: .5vw;
+    letter-spacing: .1vw;
+    margin-right: .5vw;
+    transition: all 100ms ease-out;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: white;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: .5vw;
+    padding: .4vw;
+    padding-right: 0;
+}
+
+.dropdown-content a{
+    padding: 1vw 1.1vw;
+    text-decoration: none;
+    display: block;
+    color: #000000;
+    text-align: left;
+    background-color: white;
+}
+
+.dropdown-content a:hover{background-color: #ddd}
+.dropdown:hover .dropdown-content{display: block;}
+
+.menu{
+    display: none;
+}
+
+@media screen and (max-width: 500px) {
+    h3{
+        font-size: 1.8vw;
+        margin-top:.75vw;
+        line-height: 2.5vw;
+    }
+    .icon{
+        height:9vw;
+        margin-right: 2vw;
+    }
+
+    .header a.menu{
+        display: block;
+        float:right;
+        margin-top: 1.5vw;
+    }
+
+    .header .menu .iconmenu{
+        content:url(../icons/menu.svg);
+        width:auto; 
+        height:4vw;
+    }
+
+    .header .menu:hover{
+        .iconmenu{
+            content: url(../icons/menu_h.svg);
+        }
+    } 
+    
+    .responsiveLinks{
+        display:none;
+        position: absolute;
+        right:2vw;
+        top:10vw;
+        background-color: #050a30;
+        box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+        z-index: 1;
+        border-radius: .5vw;
+        padding: .5vw;
+    }
+
+    .responsiveLinks > *{
+        margin: 0.5vw .5vw;
+        text-decoration: none;
+        display: block;
+        background-color: #050a30;
+    }
+
+    .responsiveLinks a, .responsiveLinks button{
+        text-decoration: none;
+        font-size: 1.5vw;
+        padding: 1vw;
+    }
+
+    .dropdown{
+        margin:0;
+        padding: 0;
+    }
+
+    .dropdown button{
+        padding:1vw 5vw;
+    }
+
+    .dropdown-content {
+        display:none;
+        background-color: white;
+        right: 18vw;
+        top: 13.75vw;
+        padding: 0.5vw 1vw;
+    }
+
+    .dropdown-content a{
+        white-space: nowrap;
+        padding:1.5vw;
+        margin:.5vw 0;
+    }
+
+    .dropdown-content a:hover{background-color: #ddd}
+    .dropdown:hover .dropdown-content{display:block;}
+    .responsiveLinks.display{display:block;}
+
+}
+
+/*footer styles below*/
+
+footer{
+    margin-top: auto;
+}   
+
+.footer{
+    display:flex;
+    align-items: center;
+    justify-items: center;
+    gap: 1vw;
+    margin-bottom:.5vw;
+}
+
+.footer-div{
+    display:flex;
+    justify-items: left;
+    margin-top: 1vw;
+    margin-left: 1vw;
+    gap: .5vw;
+}
+
+.footer-section{
+    display:flex;
+    justify-items: left;
+    flex-direction: column;
+    gap: .5vw;
+    margin-left: 1vw;
+}
+
+.footer-section-end{
+    margin-left: 11.25vw;
+    margin-top: 1vw;
+}
+
+.header h4{ /*footer uses same initialize setup as header so ignore name*/
+    font-size: 1.5vw;
+    font-weight: 700;
+    color:#c8d0e1;
+    text-align: center;
+    letter-spacing: .2vw;
+    padding-left: 2vw;
+    padding-right: 2vw;
+    margin-bottom: 1.2vw;
+}
+
+.footer p{
+    font-size: .70vw;
+    font-weight: 300;
+    color:white;
+    text-align: center;
+    letter-spacing: .1vw;
+    margin:0;
+    line-height:1.3vw;
+}
+
+.footer a{
+    font-size: .70vw;
+    font-weight: 300;
+    color:white;
+    text-align: center;
+    letter-spacing: .1vw;
+    padding: 0;
+    line-height:1.3vw;
+    text-decoration: underline;
+}
+
+.mail{
+    width:auto; 
+    height:1.25vw;
+    content: url(../icons/mail.svg);
+}
+.site{
+    width:auto; 
+    height:1.25vw;
+    content: url(../icons/site.svg);
+}
+.phone{
+    width:auto; 
+    height:1.25vw;
+    content: url(../icons/phone.svg);
+}
+.location{
+    width:auto; 
+    height:1.25vw;
+    content: url(../icons/location.svg);
+}
+
+.vl {
+    border-left: .25vw solid #c8d0e1;
+    border-radius: .3vw;
+    height: 4.5vw;
+    margin-top: .7vw;
+}
+
+@media screen and (max-width: 500px) {
+    .footer{
+        flex-direction: column;
+    }
+
+    .footerRow{
+        display:flex;
+        align-items: center;
+        justify-items: center;
+        gap: 7vw;
+    }
+
+    .footer-section{
+        justify-items: center;
+        gap: .5vw;
+        margin-left: 0;
+    }
+
+    .footer-div{
+        margin-top: 1.25vw;
+        gap: 1vw;
+    }
+
+    .vl {
+        border-top: .5vw solid #c8d0e1;
+        border-left: none;
+        border-radius: .3vw;
+        width: 80vw;
+        height:0;
+        margin-top: .7vw;
+    }
+
+    .header h4{
+        font-size: 2.5vw;
+        margin: 1.5vw 0 .25vw;
+    }
+
+    .mail{
+        height:2.5vw;
+    }
+    .site{
+        height:2.5vw;
+    }
+    .phone{
+        height:2.5vw;
+    }
+    .location{
+        height:2.5vw;
+    }
+
+    .footer a, .footer p{
+        line-height: 2.5vw;
+        font-size: 1.4vw;
+    }
+    .footer-section-end{
+        margin-left: 0;
+        margin-top: 3vw;
+    }
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 2vw;
+    right: 2vw;
+    background-color: white;
+    color: #050a30;
+    padding: 0.8vw 1.2vw;
+    text-decoration: none;
+    font-size: 1.5vw;
+    border-radius: 100vw;
+    font-weight: 700;
+    box-shadow: 0 0.5vw 1vw black;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    opacity: .3;
+    font-size: 2.5vw;
+    padding: .6vw 1.5vw;
+    line-height: 3.5vw;
+}
+
+.back-to-top:hover {
+    background-color: #050a30;
+    color: white;
+    opacity: 1;
+}
+
+@media screen and (max-width: 500px) {
+    .back-to-top{
+        bottom: 5vw;
+        right: 3vw;
+        font-size: 5vw;
+        padding: 2.1vw;
+        line-height: 3.5vw;
+    }
+}

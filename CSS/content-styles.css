@@ -1,0 +1,2029 @@
+#homepage{
+    /*body specific styles below*/
+
+    h1{
+        font-size: 4vw;
+        font-weight: 700;
+        color:white;
+        text-shadow: .3vw .3vw #050a30;
+        text-align: center;
+        letter-spacing: 1vw;
+        margin-top: 12%;
+    }
+
+    h2{ /*cursive*/
+        font-family: "Dynalight", cursive;
+        font-size: 4vw;
+        font-weight: 500;
+        color:#ffd230;
+        text-shadow: .2vw .2vw black;
+        text-align: center;
+        letter-spacing: .5vw;
+        margin-top: -2%;
+        margin-bottom: 7%;
+    }
+
+    h5,p{
+        margin:0;
+        padding: 0;
+    }
+
+    .banner {
+        overflow: hidden;
+        background-color: #c8d0e1;
+        padding: 2vh 1vw;
+        margin-top: 10%;
+    }
+
+    .banner h4{
+        font-size: 2.5vw;
+        font-weight: 700;
+        color:#050a30;
+        text-align: center;
+        letter-spacing: .5vw;
+        padding: 2vw;
+        margin: 0;
+    }
+
+    .intro{
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .intro a{
+        border: .25vw solid #c8d0e1;
+        border-radius: 2vw;
+        color: white;
+        font-size: 1vw;
+        font-weight:450;
+        margin: auto;
+        padding: 1vw 2vw;
+        display: block;
+        text-decoration: none;
+        transition: all 100ms ease-out;
+    }
+
+    .intro a:hover{
+        transform: scaleX(1.1) scaleY(1.1);
+        background-color: #c8d0e1;
+        color: #050a30;
+    }
+
+    .about{
+        background-color: rgba(200, 208, 225, .7);
+        border-radius: 1vw;
+        margin:3% 3%;
+        padding:3% 4%;
+        font-size: 1.5vw;
+        font-weight: 450;
+        text-align: center;
+    }
+
+    .container{
+        display: flex;
+        gap: 1vw;
+    }
+
+    .pills{
+        flex-basis: 50%;
+        background-color: rgba(5, 10, 48, .9);
+        box-shadow: 2px 8px 16px rgba(0,0,0,0.3);
+        border-radius: 2vw;
+        margin:5% 0;
+        padding:5% 3%;
+        text-align: center;
+        align-items: center;
+        color: white;
+        font-size: 1.25vw;
+        line-height: 1.75vw;
+    }
+
+    .pills h5{
+        font-size: 1.75vw;
+        font-weight: 700;
+    }
+
+    @media screen and (max-width: 500px) {
+        .banner h4{
+            font-size: 3vw;
+        }
+
+        .intro a{
+            border: .3vw solid #c8d0e1;
+            padding: 1.5vw 3vw;
+            font-size: 1.5vw;
+            border-radius: 10vw;
+        }
+        .about{
+            font-size: 1.75vw;
+        }
+        .pills h5{
+            font-size: 2.25vw;
+        }
+    }
+}
+
+#administrators{
+    /*body specific styles below*/
+
+    h1{
+        font-size: 4vw;
+        font-weight: 700;
+        color:white;
+        text-shadow: .3vw .3vw #050a30;
+        text-align: center;
+        letter-spacing: 1vw;
+        margin-top: 10%;
+    }
+
+    h2{ /*cursive*/
+        font-family: "Dynalight", cursive;
+        font-size: 4vw;
+        font-weight: 500;
+        color:#ffd230;
+        text-shadow: .2vw .2vw black;
+        text-align: center;
+        letter-spacing: .5vw;
+        margin-top: -2%;
+        margin-bottom: 7%;
+    }
+
+    .intro{
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .intro a{
+        border: .25vw solid #c8d0e1;
+        border-radius: 2vw;
+        color: white;
+        font-size: 1vw;
+        font-weight: 400;
+        margin: auto;
+        padding: 1vw 2vw;
+        display: block;
+        text-decoration: none;
+    }
+
+    .about{
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin:3% 4%;
+        padding:4%;
+        font-size: 1.25vw;
+        font-weight: 450;
+        margin-bottom: 8vw;
+    }
+
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .pills{
+        background-color: rgba(5, 10, 48, .9);
+        border-radius: 100vw;
+        display: flex;
+        padding:2% 0;
+        margin:3% 0;
+        text-align: center;
+        align-items: center;
+        color: WHITE;
+        line-height: 1.75vw;
+        box-shadow: 2px 8px 16px rgba(0,0,0,0.3);
+    }
+
+    .pills.pillAlt{
+        background-color: rgba(173, 184, 241, .9);
+        color: black;
+    }
+
+    .pill_right{
+        margin-left: 16%;
+        text-align: left;
+    }
+
+    .picture{
+        width:auto; 
+        height:19vw;
+        content: url(../Images/admins/pascual1.png);
+        border: .5vw solid #c8d0e1; 
+        border-radius: 1vw;
+        margin-left:13vw;
+    }
+
+    .picture.conde{
+        content: url(../Images/admins/conde1.png);
+        border: .5vw solid #050a30;   
+    }
+
+    .picture.amoin{
+        content: url(../Images/admins/amoin1.png);
+        border: .5vw solid #050a30;   
+    }
+
+    .picture.rio{
+        content: url(../Images/admins/rio1.png);
+        border: .5vw solid #050a30;   
+    }
+
+    .container h5{
+        font-size: 2vw;
+        font-weight: 700;
+        margin:0;
+        padding: 0;
+    }
+
+    .container p{
+        font-size: 1.5vw;
+        margin-bottom: 0;
+    }
+}
+
+#orgstruct{
+    /*body specific styles below*/
+    h1{
+        font-size: 4vw;
+        font-weight: 700;
+        color:white;
+        text-shadow: .3vw .3vw #050a30;
+        text-align: center;
+        letter-spacing: 1vw;
+        margin-top: 10%;
+    }
+
+    .intro{
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .about{
+        background-color: rgba(200, 208, 225, .9);
+        border-radius: 1vw;
+        margin:3% 10%;
+        padding:4%;
+        font-size: 1.25vw;
+        font-weight: 450;
+        margin-bottom: 8vw;
+    }
+
+    .orgtree{
+        width:auto; 
+        height:35vw;
+        content: url(../Images/orgtree.png);
+        filter: drop-shadow(2px 8px 16px rgba(0,0,0,0.5));
+    }
+}
+
+#thearchives{
+    /*body specific styles below*/
+    h1{
+        font-size: 4vw;
+        font-weight: 700;
+        color:white;
+        text-shadow: .3vw .3vw #050a30;
+        text-align: center;
+        letter-spacing: 1vw;
+        margin-top: 10%;
+    }
+
+    .intro{
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .about{
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin: 4% 3%;
+        padding: 1vw 4vw;
+        font-size: 1.5vw;
+        text-align: center;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 1vw;
+        justify-items: center;
+        max-width: 1200px;
+        margin: 3vw auto;
+    }
+
+    .gallery-card {
+        background: #fff;
+        border-radius: 1.5vw;
+        box-shadow: 0 8px 32px rgba(5,10,48,0.18);
+        overflow: hidden;
+        width: 95%;
+        transition: transform 0.1s, box-shadow 0.2s;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        margin: 0 0 2vw;
+    }
+
+    .gallery-card:hover {
+        transform: translateY(-4px) scale(1.02);
+        box-shadow: 0 16px 40px rgba(5,10,48,0.28);
+    }
+
+    .gallery-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .gallery-card-content {
+        padding: 1.5vw 1.2vw 1vw 1.2vw;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .gallery-card-title {
+        font-size: 1.2vw;
+        font-weight: 700;
+        color: #050a30;
+        margin-bottom: 2vw;
+        text-align: left;
+    }
+    @media screen and (max-width: 500px) {
+        .gallery-card-content {
+            padding: 1.5vw 1.3vw 1vw 1.3vw;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .gallery-section h4{
+            font-size: 3.2vw;
+        }
+        .gallery-card-title {
+            font-size: 1.7vw;
+        }
+    }
+}
+
+#cos{
+
+    /*body specific styles below*/
+
+    h1{
+        font-size: 4vw;
+        font-weight: 700;
+        color:white;
+        text-shadow: .3vw .3vw #050a30;
+        text-align: center;
+        letter-spacing: 1vw;
+        margin-top: 12%;
+    }
+
+    h2{ /*cursive*/
+        font-family: "Dynalight", cursive;
+        font-size: 4vw;
+        font-weight: 500;
+        color:#ffd230;
+        text-shadow: .2vw .2vw black;
+        text-align: center;
+        letter-spacing: .5vw;
+        margin-top: -2%;
+        margin-bottom: 7%;
+    }
+
+    h5,p{
+        margin:0;
+        padding: 0;
+    }
+
+    .about h4{
+        font-size: 2.5vw;
+        font-weight: 700;
+        color:#050a30;
+        text-align: center;
+        letter-spacing: .5vw;
+        margin-bottom: 2vw;
+    }
+
+    .intro{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-bottom: 5.88%;
+    }
+
+    .banner {
+        overflow: hidden;
+        background-color: #ffffff;
+        padding: 2vh 1vw;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    .button-navigation {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 1vw 2vw;
+        gap: 5vw;
+    }
+
+    .nav-button {
+        display: block;
+        width: 10vw;
+        padding: .75vw 0;
+        margin: 0;
+        border: .25vw solid black;
+        border-radius: 2vw;
+        background-color: #ffffff;
+        color: #000000;
+        font-family: "Montserrat", sans-serif;
+        font-size: 1vw;
+        font-weight: 400;
+        text-decoration: none;
+        text-align: center;
+    }
+
+    .nav-button:hover{
+        background-color: black;
+        color: white;
+    }
+
+    .about{
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin: 4% 3%;
+        padding: 1vw 4vw;
+        font-size: 1.5vw;
+        text-align: center;
+    }
+
+    .admin-section{
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin: 4% 3%;
+        padding: 1vw 2vw 5vw;
+        font-size: 1.25vw;
+        text-align: center;
+    }
+
+    .admin-title {
+        font-size: 2.5vw;
+        font-weight: 700;
+        color: #050a30;
+        text-align: center;
+        letter-spacing: 0.5vw;
+        margin-top: 4vw;
+        margin-bottom: 4vw;
+        text-transform: uppercase;
+    }
+
+    .admin-card-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 3.5vw;
+        margin: 3vw 0vw;
+    }
+
+    .admin-card {
+        display: flex;
+        align-items: center;
+        width: 45%;
+        min-width: 400px;
+        padding: 3vw 2vw;
+        border-radius: 2.5vw;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        transition: transform 0.2s ease-in-out;
+    }
+
+    .admin-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .admin-card--light {
+        background-color: #e0e4eb;
+        color: #050a30;
+    }
+
+    .admin-image-frame {
+        padding: .5vw;
+        border-radius: 8vw;
+        border: 3px solid #050a30;
+        margin-right: 2vw;
+        flex-shrink: 0;
+    }
+
+    .admin-image {
+        display: block;
+        width: 10vw;
+        height: 12vw;
+        max-width: 120px;
+        max-height: 120px;
+        object-fit: contain;
+        border-radius: 0.5vw;
+    }
+
+    .admin-text {
+        text-align: left;
+    }
+
+    .admin-name {
+        font-size: 2vw;
+        font-weight: 700;
+        margin: 0 0 1vw 0;
+    }
+
+    .admin-title-text {
+        font-size: 1.1vw;
+        font-weight: 450;
+        margin: 0;
+    }
+
+    .news{
+        background-color: #f8f9fa; /* Light background similar to image */
+        border-radius: 1vw;
+        margin:3% 3%;
+        padding: 1vw 4vw; /* Increased padding */
+        font-size: 1vw; /* Adjusted base font size */
+        text-align: left; /* Align title left */
+        overflow: hidden; /* Hide default overflow */
+    }
+
+    .news h4 { /* Style for "Latest News" */
+        font-size: 1.8vw;
+        font-weight: 600;
+        color: #050a30; /* Dark blue color */
+        margin-bottom: 2.5vw;
+        text-align: left;
+        letter-spacing: 0.1vw;
+    }
+
+    /* Remove existing p styling within .news if it conflicts */
+    .news > p {
+        display: none; /* Hide the old paragraph if needed */
+    }
+
+    .news-container {
+        display: flex;
+        overflow-x: hidden; /* Hide horizontal scrollbar, we'll use custom */
+        padding-bottom: 1.5vw; /* Space for scrollbar */
+        scroll-behavior: smooth;
+        gap: 1.5vw; /* Space between cards */
+        margin-bottom: 1.5vw; /* Space below cards */
+    }
+
+    .news-card {
+        background-color: #ffffff;
+        border-radius: 0.5vw;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        min-width: 22%; /* Adjust based on desired number of visible cards */
+        flex: 0 0 auto; /* Prevent cards from shrinking/growing */
+        padding: 1vw;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .news-card img {
+        width: 100%;
+        height: 10vw; /* Adjust height as needed */
+        object-fit: cover;
+        border-radius: 0.3vw;
+        margin-bottom: 0.8vw;
+    }
+
+    .news-card h5 { /* News title style */
+        font-size: 0.95vw;
+        font-weight: 600;
+        color: #050a30;
+        margin-bottom: 0.4vw;
+        line-height: 1.3;
+    }
+
+    .news-card p { /* News description */
+        font-size: 0.8vw;
+        color: #495057;
+        line-height: 1.4;
+        flex-grow: 1; /* Allow description to take available space */
+        margin-bottom: 0.8vw;
+    }
+
+    .news-card a {
+        font-size: 0.75vw;
+        font-weight: 600;
+        color: #0d6efd; /* Blue color for link */
+        text-decoration: none;
+        text-transform: uppercase;
+        display: flex;
+        align-items: center;
+    }
+
+        .news-card a:hover {
+        text-decoration: underline;
+        }
+
+    .news-card a::after { /* Simple arrow icon */
+        content: '→';
+        margin-left: 0.5vw;
+        font-size: 1vw;
+    }
+
+    /* Custom Scrollbar Styles */
+    .news-scrollbar {
+        width: 100%;
+        height: .5vw;
+        background-color: #e9ecef; /* Light grey track */
+        border-radius: 1vw;
+        position: relative;
+        cursor: pointer;
+        margin: 2vw 0 3vw;
+    }
+
+    .news-scrollbar-handle {
+        height: 100%;
+        background-color: #0d6efd; /* Blue handle */
+        border-radius: 1vw;
+        position: absolute;
+        width: 20%; /* Initial width, will be updated by JS */
+        cursor: grab;
+    }
+
+    .news-scrollbar-handle:active {
+        cursor: grabbing;
+    }
+
+    .faculty{
+        display: flex;
+        flex-direction: column;
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin:3% 3%;
+        padding:3% 4% 7%;
+        font-size: 1.25vw;
+        text-align: center;
+    }
+
+    .container{
+        display: flex;
+        gap: 1vw;
+    }
+
+    .pills{
+        flex-basis: 50%;
+        background-color: rgba(5, 10, 48, .9);
+        border-radius: 2vw;
+        margin: 5% 0;
+        padding: 3% 1.2%;
+        text-align: center;
+        align-items: center;
+        color: white;
+        line-height: 1.75vw;
+    }
+
+    .pills h5{
+        font-size: 1.5vw;
+        font-weight: 700;
+    }
+
+    .pills img{
+        height: 155px;
+        width: 215px;
+        margin: 1% 0;
+        padding: 1.5% 4%;
+    }
+
+    .pills2{
+        flex-basis: 50%;
+        background-color: rgba(5, 10, 48, .9);
+        border-radius: 2vw;
+        margin: 5% 0;
+        padding: 3% 1.2%;
+        text-align: center;
+        align-items: center;
+        color: white;
+        line-height: 1.75vw;
+    }
+
+    .pills2 h5{
+        font-size: 0.5vw;
+        font-weight: 400;
+    }
+
+    .pills2 p{
+        font-size: 0.75vw;
+        font-weight: 400;
+    }
+
+    .pills2 img{
+        height: 155px;
+        width: 215px;
+        margin: 1% 0;
+        padding: 1.5% 4%;
+    }
+
+    .courses-section {
+        position: relative;
+        border-radius: 1vw;
+        margin: 4% 3%;
+        padding: 1vw 6vw;
+        background-color: rgba(200, 208, 225, .8);
+        text-align: center;
+    }
+
+    .courses-section h2 {
+        font-size: 2.8vw;
+        font-weight: 800;
+        color: #fff;
+        margin-bottom: 0.5vw;
+        letter-spacing: 0.2vw;
+    }
+
+    .courses-section p {
+        font-size: 1.3vw;
+        color: #e0e0e0;
+        margin-bottom: 3vw;
+    }
+
+    .courses-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 2vw;
+        justify-items: center;
+        max-width: 1200px;
+        margin: 3vw auto;
+    }
+
+    .course-card {
+        background: #fff;
+        border-radius: 1.5vw;
+        box-shadow: 0 8px 32px rgba(5,10,48,0.18);
+        overflow: hidden;
+        width: 100%;
+        max-width: 350px;
+        transition: transform 0.2s, box-shadow 0.2s;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .course-card:hover {
+        transform: translateY(-8px) scale(1.03);
+        box-shadow: 0 16px 40px rgba(5,10,48,0.28);
+    }
+
+    .course-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .course-card-content {
+        padding: 1.5vw 1.2vw 1vw 1.2vw;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .course-card-title {
+        font-size: 1.2vw;
+        font-weight: 700;
+        color: #050a30;
+        margin-bottom: 0.5vw;
+        text-align: left;
+    }
+
+    .course-card-major {
+        font-size: 1vw;
+        font-weight: 500;
+        color: #444;
+        margin-bottom: 1vw;
+        text-align: left;
+    }
+
+    .course-card-major.list ul{
+        text-indent: 2vw;
+        display: inline-block;
+    }
+
+    .course-card-link {
+        margin-top: 1vw;
+        text-align: left;
+    }
+
+    .modal-overlay {
+        display: none;
+        position: fixed;
+        z-index: 20;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0,0,0,0.6);
+        padding-top: 60px; 
+        align-items: center;
+        justify-content: center;
+        animation-name: backdrop;
+        animation-duration: 0.4s;
+    }
+
+    .modal-content {
+        background-color: #fefefe;
+        margin: auto;
+        padding: 3vw;
+        border: 1px solid #888;
+        width: 60%;
+        max-width: 700px;
+        border-radius: 10px;
+        position: relative;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);
+        animation-name: animatetop;
+        animation-duration: 0.4s;
+    }
+
+    .modal-close-animate{
+        animation-name: modal-fadeall;
+        animation-duration: 0.4s;
+    }
+
+    .modal-close {
+        color: #aaa;
+        position: absolute;
+        top: 5%;
+        right: 6%;
+        font-size: 3.5vw;
+        font-weight: bold;
+    }
+
+    .modal-close:hover,
+    .modal-close:focus {
+        color: black;
+        text-decoration: none;
+        cursor: pointer;
+    }
+
+    .modal-content h2 {
+        font-family: "Montserrat", sans-serif; 
+        font-size: 1.8vw;
+        color: #050a30;
+        text-shadow: none;
+        text-align: left;
+        letter-spacing: normal;
+        margin-bottom: 1.5vw;
+    }
+
+    .modal-content p {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1vw;
+        color: #333;
+        line-height: 1.6;
+        text-align: left;
+    }
+
+    .open-modal-btn {
+        background: none;
+        border: none;
+        color: #050a30;
+        font-weight: 600;
+        text-decoration: underline;
+        font-size: 1vw;
+        transition: color 0.2s;
+        cursor: pointer;
+        padding: 0;
+        font-family: inherit;
+    }
+
+    .open-modal-btn:hover {
+        color: #ffd230;
+    }
+
+    .dean-section {
+        margin-top: 4vw; 
+    }
+
+    .dean-title {
+        font-size: 2.2vw;
+        font-weight: 700;
+        color: #050a30;
+        text-align: center;
+        letter-spacing: 0.3vw;
+        margin-bottom: 3vw;
+        text-transform: uppercase;
+    }
+
+    .dean-content {
+        display: flex;
+        align-items: center;
+        border-radius: 1.5vw;
+        padding: 2vw 3vw;
+        gap: 5vw;
+        margin: 2vw 5vw;
+    }
+
+    .dean-image-frame {
+        padding: 0.8vw;
+        border-radius: 1.5vw; 
+        background-color: #fff;
+        flex-shrink: 0;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .dean-image {
+        display: block;
+        width: 15vw;
+        height: 20vw;
+        max-width: 600px;
+        max-height: 760px;
+        object-fit: cover;
+        border-radius: 1vw; 
+    }
+
+    .dean-text {
+        padding: 2vw;
+        background-color: rgba(5, 10, 48, 0.8);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        border-radius: 1.5vw; 
+        color: #e0e4eb;
+        text-align: left;
+        text-align: justify;
+    }
+
+    .dean-text p{
+        margin-left: 2vw;
+        line-height: 1.6;
+        font-size: 1vw;
+    }
+
+    .dean-text h5{
+        font-size: 1.5vw;
+        margin-bottom: 1vw;
+    }
+
+    .faculty-image{
+        width:auto; 
+        height:60vw;
+        content: url(../Images/costree.png);
+        filter: drop-shadow(2px 8px 16px rgba(0,0,0,0.5));
+    }
+
+    @media screen and (max-width: 500px) {
+        .banner h4{
+            font-size: 3vw;
+        }
+
+        .nav-button{
+            width: 12vw;
+            padding: 1vw .25vw;
+            border: .35vw solid black;
+            border-radius: 5vw;
+            font-size: 1.25vw;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 4vw;
+            justify-items: center;
+            max-width: 1200px;
+            margin: 3vw auto;
+        }
+        .course-card {
+            width: 80%;
+        }
+
+        .dean-content {
+            padding: 1vw;
+            gap: 5vw;
+            margin: 4vw 1vw;
+        }
+        .dean-title {
+            font-size: 2.7vw;
+        }
+        .admin-title {
+            font-size: 2.7vw;
+        }
+        .dean-image {
+            width: 17vw;
+            height: 22vw;
+        }
+        .dean-text p{
+            font-size: 1.5vw;
+        }
+        .dean-text h5{
+            font-size: 2vw;
+        }
+
+        .course-card-content {
+            padding: 1.5vw 1.3vw 1vw 1.3vw;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .courses-section h4{
+            font-size: 3.2vw;
+        }
+        .course-card-title {
+            font-size: 1.7vw;
+        }
+
+        .course-card-major {
+            font-size: 1.5vw;
+        }
+        .open-modal-btn {
+            font-size: 1.5vw;
+        }
+        .modal-content h2 {
+            font-size: 2.5vw;
+        }
+
+        .modal-content p {
+            font-size: 1.6vw;
+        }
+
+        .admin-name {
+            font-size: 2.5vw;
+        }
+        .admin-title-text {
+            font-size: 1.6vw;
+        }
+
+        .news h4 { /* Style for "Latest News" */
+            font-size: 2.5vw;
+        }
+        .news-card h5 { /* News title style */
+            font-size: 1.6vw;
+            line-height: 1.8;
+        }
+
+        .news-card p { /* News description */
+            font-size: 1.2vw;
+            color: #495057;
+            line-height: 1.4;
+            flex-grow: 1; /* Allow description to take available space */
+            margin-bottom: 0.8vw;
+        }
+
+        .news-card a {
+            font-size: 1vw;
+        }
+
+        .news-card a::after { /* Simple arrow icon */
+            content: '→';
+            margin-left: 0.5vw;
+            font-size: 1.25vw;
+        }
+        .news-scrollbar {
+            height: .75vw;
+        }
+    }
+}
+
+#coeng{
+    /*body specific styles below*/
+
+    h1{
+        font-size: 4vw;
+        font-weight: 700;
+        color:white;
+        text-shadow: .3vw .3vw #050a30;
+        text-align: center;
+        letter-spacing: 1vw;
+        margin-top: 12%;
+    }
+
+    h2{ /*cursive*/
+        font-family: "Dynalight", cursive;
+        font-size: 4vw;
+        font-weight: 500;
+        color:#ffd230;
+        text-shadow: .2vw .2vw black;
+        text-align: center;
+        letter-spacing: .5vw;
+        margin-top: -2%;
+        margin-bottom: 7%;
+    }
+
+    h5,p{
+        margin:0;
+        padding: 0;
+    }
+
+    .courses-section h4{
+        font-size: 2.5vw;
+        font-weight: 700;
+        color:#050a30;
+        text-align: center;
+        letter-spacing: .5vw;
+        margin-bottom: 5vw;
+    }
+
+    .intro{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-bottom: 5.88%;
+    }
+
+    .nav {
+        overflow: hidden;
+        background-color: #ffffff;
+        padding: 2vh 1vw;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    .banner {
+        overflow: hidden;
+        background-color: #c8d0e1;
+        padding: 2vh 1vw;
+        margin-top: 10%;
+    }
+
+    .banner h4{
+        font-size: 2.5vw;
+        font-weight: 700;
+        color:#050a30;
+        text-align: center;
+        letter-spacing: .5vw;
+        padding: 2vw;
+        margin: 0;
+    }
+
+    .button-navigation {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 1vw 2vw;
+        gap: 5vw;
+    }
+
+    .nav-button {
+        display: block;
+        width: 10vw;
+        padding: .75vw 0;
+        margin: 0;
+        border: .25vw solid black;
+        border-radius: 2vw;
+        background-color: #ffffff;
+        color: #000000;
+        font-family: "Montserrat", sans-serif;
+        font-size: 1vw;
+        font-weight: 400;
+        text-decoration: none;
+        text-align: center;
+    }
+
+    .nav-button:hover{
+        background-color: black;
+        color: white;
+    }
+
+    .about{
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin: 4% 3%;
+        padding: 1vw 4vw;
+        font-size: 1.5vw;
+        text-align: center;
+    }
+
+    .faculty{
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin:3% 3%;
+        padding:3% 4%;
+        font-size: 1.25vw;
+        text-align: center;
+    }
+
+    .courses-section {
+        position: relative;
+        border-radius: 1vw;
+        margin: 4% 3%;
+        padding: 1vw 6vw;
+        background-color: rgba(200, 208, 225, .8);
+        text-align: center;
+    }
+
+    .courses-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 1vw;
+        justify-items: center;
+        max-width: 1200px;
+        margin: 3vw auto;
+    }
+
+    .course-card {
+        background: #fff;
+        border-radius: 1.5vw;
+        box-shadow: 0 8px 32px rgba(5,10,48,0.18);
+        overflow: hidden;
+        width: 95%;
+        transition: transform 0.1s, box-shadow 0.2s;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .course-card:hover {
+        transform: translateY(-4px) scale(1.02);
+        box-shadow: 0 16px 40px rgba(5,10,48,0.28);
+    }
+
+    .course-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .course-card-content {
+        padding: 1.5vw 1.2vw 1vw 1.2vw;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .course-card-title {
+        font-size: 1.2vw;
+        font-weight: 700;
+        color: #050a30;
+        margin-bottom: 2vw;
+        text-align: left;
+    }
+
+    .course-card-major.list ul{
+        text-indent: 2vw;
+        display: inline-block;
+    }
+    
+    .dean-section {
+        margin-top: 4vw; 
+    }
+
+    .dean-title {
+        font-size: 2.2vw;
+        font-weight: 700;
+        color: #050a30;
+        text-align: center;
+        letter-spacing: 0.3vw;
+        margin-bottom: 3vw;
+        text-transform: uppercase;
+    }
+
+    .dean-content {
+        display: flex;
+        align-items: center;
+        border-radius: 1.5vw;
+        padding: 2vw 3vw;
+        gap: 5vw;
+        margin: 2vw 5vw;
+    }
+
+    .dean-image-frame {
+        padding: 0.8vw;
+        border-radius: 1.5vw; 
+        background-color: #fff;
+        flex-shrink: 0;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .dean-image {
+        display: block;
+        width: 15vw;
+        height: 20vw;
+        max-width: 600px;
+        max-height: 760px;
+        object-fit: cover;
+        border-radius: 1vw; 
+    }
+
+    .dean-text {
+        padding: 2vw;
+        background-color: rgba(5, 10, 48, 0.8);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        border-radius: 1.5vw; 
+        color: #e0e4eb;
+        text-align: left;
+        text-align: justify;
+    }
+
+    .dean-text p{
+        margin-left: 2vw;
+        line-height: 1.6;
+        font-size: 1vw;
+    }
+
+    .dean-text h5{
+        font-size: 1.75vw;
+        margin-bottom: 1vw;
+    }
+
+    @media screen and (max-width: 500px) {
+        .banner h4{
+            font-size: 3vw;
+        }
+
+        .nav-button{
+            width: 12vw;
+            padding: 1vw .25vw;
+            border: .35vw solid black;
+            border-radius: 5vw;
+            font-size: 1.25vw;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 4vw;
+            justify-items: center;
+            max-width: 1200px;
+            margin: 3vw auto;
+        }
+        .course-card {
+            width: 80%;
+        }
+
+        .dean-content {
+            padding: 1vw;
+            gap: 5vw;
+            margin: 4vw 1vw;
+        }
+        .dean-title {
+            font-size: 2.7vw;
+        }
+        .dean-image {
+            width: 17vw;
+            height: 22vw;
+        }
+        .dean-text p{
+            font-size: 1.5vw;
+        }
+        .dean-text h5{
+            font-size: 2vw;
+        }
+
+        .course-card-content {
+            padding: 1.5vw 1.3vw 1vw 1.3vw;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .courses-section h4{
+            font-size: 3.2vw;
+        }
+        .course-card-title {
+            font-size: 1.7vw;
+        }
+
+        .course-card-major {
+            font-size: 1.5vw;
+        }
+    }
+}
+
+#cit{
+    /*body specific styles below*/
+
+    h1{
+        font-size: 4vw;
+        font-weight: 700;
+        color:white;
+        text-shadow: .3vw .3vw #050a30;
+        text-align: center;
+        letter-spacing: 1vw;
+        margin-top: 12%;
+    }
+
+    h2{ /*cursive*/
+        font-family: "Dynalight", cursive;
+        font-size: 4vw;
+        font-weight: 500;
+        color:#ffd230;
+        text-shadow: .2vw .2vw black;
+        text-align: center;
+        letter-spacing: .5vw;
+        margin-top: -2%;
+        margin-bottom: 7%;
+    }
+
+    h5,p{
+        margin:0;
+        padding: 0;
+    }
+
+    .courses-section h4{
+        font-size: 2.5vw;
+        font-weight: 700;
+        color:#050a30;
+        text-align: center;
+        letter-spacing: .5vw;
+        margin-bottom: 5vw;
+    }
+
+    .intro{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-bottom: 5.88%;
+    }
+
+    .nav {
+        overflow: hidden;
+        background-color: #ffffff;
+        padding: 2vh 1vw;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    .banner {
+        overflow: hidden;
+        background-color: #c8d0e1;
+        padding: 2vh 1vw;
+        margin-top: 10%;
+    }
+
+    .banner h4{
+        font-size: 2.5vw;
+        font-weight: 700;
+        color:#050a30;
+        text-align: center;
+        letter-spacing: .5vw;
+        padding: 2vw;
+        margin: 0;
+    }
+
+    .button-navigation {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 1vw 2vw;
+        gap: 5vw;
+    }
+
+    .nav-button {
+        display: block;
+        width: 10vw;
+        padding: .75vw 0;
+        margin: 0;
+        border: .25vw solid black;
+        border-radius: 2vw;
+        background-color: #ffffff;
+        color: #000000;
+        font-family: "Montserrat", sans-serif;
+        font-size: 1vw;
+        font-weight: 400;
+        text-decoration: none;
+        text-align: center;
+    }
+
+    .nav-button:hover{
+        background-color: black;
+        color: white;
+    }
+
+    .about{
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin: 4% 3%;
+        padding: 1vw 4vw;
+        font-size: 1.5vw;
+        text-align: center;
+    }
+
+    .faculty{
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin:3% 3%;
+        padding:3% 4%;
+        font-size: 1.25vw;
+        text-align: center;
+    }
+
+    .courses-section {
+        position: relative;
+        border-radius: 1vw;
+        margin: 4% 3%;
+        padding: 1vw 6vw;
+        background-color: rgba(200, 208, 225, .9);
+        text-align: center;
+    }
+
+    .courses-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 1vw;
+        justify-items: center;
+        max-width: 1200px;
+        margin: 3vw auto;
+    }
+
+    .course-card {
+        background: #fff;
+        border-radius: 1.5vw;
+        box-shadow: 0 8px 32px rgba(5,10,48,0.18);
+        overflow: hidden;
+        width: 75%;
+        transition: transform 0.1s, box-shadow 0.2s;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .course-card:hover {
+        transform: translateY(-4px) scale(1.02);
+        box-shadow: 0 16px 40px rgba(5,10,48,0.28);
+    }
+
+    .course-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .course-card-content {
+        padding: 1.5vw 1.2vw 1vw 1.2vw;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .course-card-title {
+        font-size: 1.2vw;
+        font-weight: 700;
+        color: #050a30;
+        margin-bottom: 0.5vw;
+        text-align: left;
+    }
+
+    .course-card-major {
+        font-size: 1vw;
+        font-weight: 500;
+        color: #444;
+        margin-bottom: 1vw;
+        text-align: left;
+    }
+
+    .course-card-major.list ul{
+        text-indent: 2vw;
+        display: inline-block;
+    }
+    
+    .dean-section {
+        margin-top: 4vw; 
+    }
+
+    .dean-title {
+        font-size: 2.2vw;
+        font-weight: 700;
+        color: #050a30;
+        text-align: center;
+        letter-spacing: 0.3vw;
+        margin-bottom: 3vw;
+        text-transform: uppercase;
+    }
+
+    .dean-content {
+        display: flex;
+        align-items: center;
+        border-radius: 1.5vw;
+        padding: 2vw 3vw;
+        gap: 5vw;
+        margin: 2vw 5vw;
+    }
+
+    .dean-image-frame {
+        padding: 0.8vw;
+        border-radius: 1.5vw; 
+        background-color: #fff;
+        flex-shrink: 0;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .dean-image {
+        display: block;
+        width: 15vw;
+        height: 20vw;
+        max-width: 600px;
+        max-height: 760px;
+        object-fit: cover;
+        border-radius: 1vw; 
+    }
+
+    .dean-text {
+        padding: 2vw;
+        background-color: rgba(5, 10, 48, 0.8);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        border-radius: 1.5vw; 
+        color: #e0e4eb;
+        text-align: left;
+        text-align: justify;
+    }
+
+    .dean-text p{
+        margin-left: 2vw;
+        line-height: 1.6;
+        font-size: 1vw;
+    }
+
+    .dean-text h5{
+        font-size: 1.75vw;
+        margin-bottom: 1vw;
+    }
+
+    @media screen and (max-width: 500px) {
+        .banner h4{
+            font-size: 3vw;
+        }
+
+        .nav-button{
+            width: 12vw;
+            padding: 1vw .25vw;
+            border: .35vw solid black;
+            border-radius: 5vw;
+            font-size: 1.25vw;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 4vw;
+            justify-items: center;
+            max-width: 1200px;
+            margin: 3vw auto;
+        }
+        .course-card {
+            width: 80%;
+        }
+
+        .dean-content {
+            padding: 1vw;
+            gap: 5vw;
+            margin: 4vw 1vw;
+        }
+        .dean-title {
+            font-size: 2.7vw;
+        }
+        .dean-image {
+            width: 17vw;
+            height: 22vw;
+        }
+        .dean-text p{
+            font-size: 1.5vw;
+        }
+        .dean-text h5{
+            font-size: 2vw;
+        }
+
+        .course-card-content {
+            padding: 1.5vw 1.3vw 1vw 1.3vw;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .courses-section h4{
+            font-size: 3.2vw;
+        }
+        .course-card-title {
+            font-size: 1.7vw;
+        }
+
+        .course-card-major {
+            font-size: 1.5vw;
+        }
+    }
+}
+
+#coe{
+    /*body specific styles below*/
+
+    h1{
+        font-size: 4vw;
+        font-weight: 700;
+        color:white;
+        text-shadow: .3vw .3vw #050a30;
+        text-align: center;
+        letter-spacing: 1vw;
+        margin-top: 12%;
+    }
+
+    h2{ /*cursive*/
+        font-family: "Dynalight", cursive;
+        font-size: 4vw;
+        font-weight: 500;
+        color:#ffd230;
+        text-shadow: .2vw .2vw black;
+        text-align: center;
+        letter-spacing: .5vw;
+        margin-top: -2%;
+        margin-bottom: 7%;
+    }
+
+    h5,p{
+        margin:0;
+        padding: 0;
+    }
+
+    .courses-section h4{
+        font-size: 2.5vw;
+        font-weight: 700;
+        color:#050a30;
+        text-align: center;
+        letter-spacing: .5vw;
+        margin-bottom: 5vw;
+    }
+
+    .intro{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-bottom: 5.88%;
+    }
+
+    .nav {
+        overflow: hidden;
+        background-color: #ffffff;
+        padding: 2vh 1vw;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    .banner {
+        overflow: hidden;
+        background-color: #c8d0e1;
+        padding: 2vh 1vw;
+        margin-top: 10%;
+    }
+
+    .banner h4{
+        font-size: 2.5vw;
+        font-weight: 700;
+        color:#050a30;
+        text-align: center;
+        letter-spacing: .5vw;
+        padding: 2vw;
+        margin: 0;
+    }
+
+    .button-navigation {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 1vw 2vw;
+        gap: 5vw;
+    }
+
+    .nav-button {
+        display: block;
+        width: 10vw;
+        padding: .75vw 0;
+        margin: 0;
+        border: .25vw solid black;
+        border-radius: 2vw;
+        background-color: #ffffff;
+        color: #000000;
+        font-family: "Montserrat", sans-serif;
+        font-size: 1vw;
+        font-weight: 400;
+        text-decoration: none;
+        text-align: center;
+    }
+
+    .nav-button:hover{
+        background-color: black;
+        color: white;
+    }
+
+    .about{
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin: 4% 3%;
+        padding: 1vw 4vw;
+        font-size: 1.5vw;
+        text-align: center;
+    }
+
+    .faculty{
+        background-color: rgba(200, 208, 225, .8);
+        border-radius: 1vw;
+        margin:3% 3%;
+        padding:3% 4%;
+        font-size: 1.25vw;
+        text-align: center;
+    }
+
+    .courses-section {
+        position: relative;
+        border-radius: 1vw;
+        margin: 4% 3%;
+        padding: 1vw 6vw;
+        background-color: rgba(200, 208, 225, .8);
+        text-align: center;
+    }
+
+    .courses-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 1vw;
+        justify-items: center;
+        max-width: 1200px;
+        margin: 3vw auto;
+    }
+
+    .course-card {
+        background: #fff;
+        border-radius: 1.5vw;
+        box-shadow: 0 8px 32px rgba(5,10,48,0.18);
+        overflow: hidden;
+        width: 95%;
+        transition: transform 0.1s, box-shadow 0.2s;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .course-card:hover {
+        transform: translateY(-4px) scale(1.02);
+        box-shadow: 0 16px 40px rgba(5,10,48,0.28);
+    }
+
+    .course-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .course-card-content {
+        padding: 1.5vw 1.2vw 1vw 1.2vw;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .course-card-title {
+        font-size: 1.2vw;
+        font-weight: 700;
+        color: #050a30;
+        margin-bottom: 0.5vw;
+        text-align: left;
+    }
+
+    .course-card-major {
+        font-size: 1vw;
+        font-weight: 500;
+        color: #444;
+        margin-bottom: 1vw;
+        text-align: left;
+    }
+
+    .course-card-major.list ul{
+        text-indent: 2vw;
+        display: inline-block;
+    }
+    
+    .dean-section {
+        margin-top: 4vw; 
+    }
+
+    .dean-title {
+        font-size: 2.2vw;
+        font-weight: 700;
+        color: #050a30;
+        text-align: center;
+        letter-spacing: 0.3vw;
+        margin-bottom: 3vw;
+        text-transform: uppercase;
+    }
+
+    .dean-content {
+        display: flex;
+        align-items: center;
+        border-radius: 1.5vw;
+        padding: 2vw 3vw;
+        gap: 5vw;
+        margin: 2vw 5vw;
+    }
+
+    .dean-image-frame {
+        padding: 0.8vw;
+        border-radius: 1.5vw; 
+        background-color: #fff;
+        flex-shrink: 0;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .dean-image {
+        display: block;
+        width: 15vw;
+        height: 20vw;
+        max-width: 600px;
+        max-height: 760px;
+        object-fit: cover;
+        border-radius: 1vw; 
+    }
+
+    .dean-text {
+        padding: 2vw;
+        background-color: rgba(5, 10, 48, 0.8);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        border-radius: 1.5vw; 
+        color: #e0e4eb;
+        text-align: left;
+        text-align: justify;
+    }
+
+    .dean-text p{
+        margin-left: 2vw;
+        line-height: 1.6;
+        font-size: 1vw;
+    }
+
+    .dean-text h5{
+        font-size: 1.75vw;
+        margin-bottom: 1vw;
+    }
+
+    @media screen and (max-width: 500px) {
+        .banner h4{
+            font-size: 3vw;
+        }
+
+        .nav-button{
+            width: 12vw;
+            padding: 1vw .25vw;
+            border: .35vw solid black;
+            border-radius: 5vw;
+            font-size: 1.25vw;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 4vw;
+            justify-items: center;
+            max-width: 1200px;
+            margin: 3vw auto;
+        }
+        .course-card {
+            width: 80%;
+        }
+
+        .dean-content {
+            padding: 1vw;
+            gap: 5vw;
+            margin: 4vw 1vw;
+        }
+        .dean-title {
+            font-size: 2.7vw;
+        }
+        .dean-image {
+            width: 17vw;
+            height: 22vw;
+        }
+        .dean-text p{
+            font-size: 1.5vw;
+        }
+        .dean-text h5{
+            font-size: 2vw;
+        }
+
+        .course-card-content {
+            padding: 1.5vw 1.3vw 1vw 1.3vw;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .courses-section h4{
+            font-size: 3.2vw;
+        }
+        .course-card-title {
+            font-size: 1.7vw;
+        }
+        .course-card-major {
+            font-size: 1.5vw;
+        }
+    }
+}
