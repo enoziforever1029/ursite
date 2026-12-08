@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../CSS/navstyle.css">
+    <link rel="stylesheet" href="../CSS/content-styles.css">
+
+    <style>
+        body{
+            background-image: url(../Images/bgcos.png);
+        }
+        
+        @keyframes backdrop {
+            from {background-color: rgba(0,0,0,0);}
+            to {background-color: rgba(0,0,0,0.6);}
+        }
+        @keyframes animatetop {
+            from {top: -300px; opacity: 0;}
+            to {top: 0; opacity: 1;}
+        }
+
+        @keyframes modal-fadeall {
+            from {opacity: 1; visibility: 100%;}
+            to {opacity: 0; visibility: 0%;}
+        }
+    </style>
+</head>
+
+<body id="cos">
+    <div class="header">
+        <a href="../home.html" class="nohighlight">
+            <div class="header-left">
+                <div class="icon"></div>
+                <div class="nohighlight">
+                    <h3>UNIVERSITY OF RIZAL SYSTEM</h3>
+                    <h3>MORONG CAMPUS</h3>
+                </div>
+            </div>
+        </a>
+        <div class="header-right" id="TopNav">
+            <a href="../home.html">Home</a>
+            <a href="../admin.html">Administrators</a>
+            <a href="../struct.html">Structure</a>
+            <div class="dropdown">
+                <button class="active">Colleges</button>
+                <div class="dropdown-content">
+                    <a href="coe.html">College of Education</a>
+                    <a href="coeng.html">College of Engineering</a>
+                    <a href="cit.html">College of Industrial Technology</a>
+                    <a href="cos.html" class="active">College of Science</a>
+                </div>
+            </div>
+            <a href="../archives.html">Archives</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+        <a href="javascript:void(0);" class="menu" onclick="menuClick()">
+            <div class="iconmenu"></div>
+        </a>
+    </div>
+
+    <!--body content below-->
+
+    <div class="intro">
+        <h1>
+            COLLEGE OF SCIENCE
+        </h1>
+
+        <h2>
+            Nurturing Tomorrow's Noblest
+        </h2>
+
+        
+    </div>
+
+    <div class="banner">
+        <div class="button-navigation">
+            <a href="#about" class="nav-button">DEAN</a>
+            <a href="#courses" class="nav-button">COURSES</a>
+            <a href="#orgs" class="nav-button">ORGS</a>
+            <a href="#news" class="nav-button">NEWS</a>
+            <a href="#faculty" class="nav-button">FACULTY</a>
+        </div>
+    </div>
+
+    <div class="about" id="about">
+        <div class="dean-section">
+            <div class="dean-title">DEAN OF COLLEGE OF SCIENCE</div>
+            <div class="dean-content">
+                <div class="dean-image-frame">
+                    <img src="../Images/Deans/dean-of-science.png" alt="Dean of College of Industrial Technology" class="dean-image"> 
+                </div>
+                <div class="dean-text">
+                    <h5> Dr. Wilma R. Lomangaya</h5>
+                    <p>
+                        She is the Dean of the College of Science at the University 
+                        of Rizal System - Morong Campus (URSM), holding a PhD in Mathematical 
+                        Sciences and a Professional Teaching license. Before becoming dean, she 
+                        served as the OIC Campus Director, showcasing her leadership in academic 
+                        administration. Dr. Lomangaya actively engages with students, supports 
+                        academic planning, and recognizes achievements such as Dean's List honors. 
+                        As dean, she focuses on promoting collaboration and excellence within the 
+                        college, aiming to raise academic standards and empower both faculty and 
+                        students.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="courses-section" id="courses">
+        <div class="admin-title">COURSES OFFERED</div>
+        <div class="courses-grid">
+            <div class="course-card">
+                <img src="../Images/COS/biology.png" alt="Biology">
+                <div class="course-card-content">
+                    <div>
+                        <div class="course-card-title">BACHELOR OF SCIENCE IN BIOLOGY</div>
+                        <div class="course-card-major">Major in:
+                            <ul class="list">
+                                <li>Microbiology</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="course-card-link">
+                        <button class="open-modal-btn" data-course="biology">See More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="../Images/COS/humanservices.png" alt="Human Services">
+                <div class="course-card-content">
+                    <div>
+                        <div class="course-card-title">BACHELOR OF SCIENCE IN HUMAN SERVICES</div>
+                    </div>
+                    <div class="course-card-link">
+                         <button class="open-modal-btn" data-course="humanservices">See More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="../Images/COS/psychology.png" alt="Psychology">
+                <div class="course-card-content">
+                    <div>
+                        <div class="course-card-title">BACHELOR OF SCIENCE IN PSYCHOLOGY</div>
+                    </div>
+                     <div class="course-card-link">
+                         <button class="open-modal-btn" data-course="psychology">See More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="../Images/COS/mathematics.png" alt="Mathematics">
+                <div class="course-card-content">
+                    <div>
+                        <div class="course-card-title">BACHELOR OF SCIENCE IN MATHEMATICS</div>
+                    </div>
+                     <div class="course-card-link">
+                         <button class="open-modal-btn" data-course="mathematics">See More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="../Images/COS/computerscience.png" alt="Computer Science">
+                <div class="course-card-content">
+                    <div>
+                        <div class="course-card-title">BACHELOR OF SCIENCE IN COMPUTER SCIENCE</div>
+                    </div>
+                    <div class="course-card-link">
+                         <button class="open-modal-btn" data-course="computerscience">See More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="admin-section" id="orgs">
+        <div class="admin-title">ORGANIZATIONS</div>
+        <div class="admin-card-container">
+            <div class="admin-card admin-card--light">
+                <div class="admin-image-frame">
+                    <img src="../Images/logos/BIOSA_LOGO.png" alt="BIOSA Logo" class="admin-image">
+                </div>
+                <div class="admin-text">
+                    <h3 class="admin-name">BIOSA</h3>
+                    <p class="admin-title-text">The Biological Society Association (BIOSA) is a student-led organization within the College of Science at the University of Rizal System - Morong (URSM). 
+                        BIOSA serves as a platform for students pursuing biological sciences to engage in academic enrichment, research initiatives, and community outreach programs.</p>
+                </div>
+            </div>
+            <div class="admin-card admin-card--light">
+                <div class="admin-image-frame">
+                    <img src="../Images/logos/BGP_LOGO.png" alt="BGP Logo" class="admin-image">
+                </div>
+                <div class="admin-text">
+                    <h3 class="admin-name">BGP</h3>
+                    <p class="admin-title-text">The Buklurang Gabay Patnubay (BGP) is a student organization affiliated with the College of Science at the University of Rizal System - Morong (URSM). 
+                        BGP is committed to serving the student community with heart, passion, and purpose.</p>
+                </div>
+            </div><div class="admin-card admin-card--light">
+                <div class="admin-image-frame">
+                    <img src="../Images/logos/COSAA_LOGO.png" alt="COSAA Logo" class="admin-image">
+                </div>
+                <div class="admin-text">
+                    <h3 class="admin-name">COSAA</h3>
+                    <p class="admin-title-text">The College of Science Athletic Association (COSAA) is a student-led organization at the University of Rizal System - Morong (URSM), dedicated to promoting sportsmanship, physical fitness, and camaraderie among students within the College of Science. 
+                        COSAA organizes and facilitates various athletic events and competitions, encouraging students to engage in sports and recreational activities that complement their academic pursuits.</p>
+                </div>
+            </div>
+            <div class="admin-card admin-card--light">
+                <div class="admin-image-frame">
+                    <img src="../Images/logos/COSSB_LOGO.png" alt="COSSB Logo" class="admin-image">
+                </div>
+                <div class="admin-text">
+                    <h3 class="admin-name">COSSB</h3>
+                    <p class="admin-title-text">The College of Science Student Body (COSSB) is the official student organization representing the College of Science at the University of Rizal System - Morong (URSM). 
+                        Functioning as the "mother organization" for all science-related student groups within the college, COSSB plays a pivotal role in unifying and coordinating various departmental and program-specific organizations.</p>
+                </div>
+            </div><div class="admin-card admin-card--light">
+                <div class="admin-image-frame">
+                    <img src="../Images/logos/MathCircle_Logo.png" alt="Math Circle Logo" class="admin-image">
+                </div>
+                <div class="admin-text">
+                    <h3 class="admin-name">Math Circle</h3>
+                    <p class="admin-title-text">The College of Science Mathematics Circle (COS Math Circle) is a student organization at the University of Rizal System - Morong (URSM), operating under the College of Science. 
+                        Its primary objectives are to enhance the mathematical abilities of students and to develop leadership potential among Bachelor of Science in Mathematics majors.</p>
+                </div>
+            </div>
+            <div class="admin-card admin-card--light">
+                <div class="admin-image-frame">
+                    <img src="../Images/logos/SMS_LOGO.png" alt="SMS Logo" class="admin-image">
+                </div>
+                <div class="admin-text">
+                    <h3 class="admin-name">SMS</h3>
+                    <p class="admin-title-text">The Samahan ng mga Mag-aaral sa Sikolohiya (SMS) is the official student organization for psychology majors at the University of Rizal System - Morong Campus (URSM). 
+                        Operating under the College of Science, SMS is dedicated to fostering academic excellence, psychological awareness, and community engagement among its members.</p>
+                </div>
+            </div><div class="admin-card admin-card--light">
+                <div class="admin-image-frame">
+                    <img src="../Images/logos/SRO_LOGO.png" alt="Dr. Nancy T. Pascual" class="admin-image">
+                </div>
+                <div class="admin-text">
+                    <h3 class="admin-name">SRO</h3>
+                    <p class="admin-title-text">The Technology Innovators through Programming and Algorithm Sciences (TIPA) is a
+                        student organization under the College of Science at the University of Rizal System -
+                        Morong (URSM) campus. It primarily serves students enrolled in the Bachelor of Science in
+                        Computer Science (BSCS) program.</p>
+                </div>
+            </div>
+            <div class="admin-card admin-card--light">
+                <div class="admin-image-frame">
+                    <img src="../Images/logos/StARGAD_logo.png" alt="StAR GAD Logo" class="admin-image">
+                </div>
+                <div class="admin-text">
+                    <h3 class="admin-name">StAR GAD</h3>
+                    <p class="admin-title-text">The STARGAD is a student organization within the College of Science at the University of Rizal System - Morong Campus (URSM). 
+                        Established to promote inclusivity, awareness, and equality for all gender identities, STAR GAD serves as a platform for students to engage in gender-related discussions and initiatives.</p>
+                </div>
+            </div><div class="admin-card admin-card--light">
+                <div class="admin-image-frame">
+                    <img src="../Images/logos/TIPA_LOGO.png" alt="TIPA Logo" class="admin-image">
+                </div>
+                <div class="admin-text">
+                    <h3 class="admin-name">TIPA</h3>
+                    <p class="admin-title-text">The Technology Innovators through Programming and Algorithm Sciences (TIPA) is a
+                        student organization under the College of Science at the University of Rizal System -
+                        Morong (URSM) campus. It primarily serves students enrolled in the Bachelor of Science in
+                        Computer Science (BSCS) program.</p>
+                </div>
+            </div>
+            <div class="admin-card admin-card--light">
+                <div class="admin-image-frame">
+                    <img src="../Images/logos/THE_ESSENCE.png" alt="The Essence Logo" class="admin-image">
+                </div>
+                <div class="admin-text">
+                    <h3 class="admin-name">The Essence</h3>
+                    <p class="admin-title-text">The Essence is the official student publication of the College of Science at the University of Rizal System - Morong Campus (URSM). 
+                        Serving as the voice of the student body, it provides a platform for aspiring writers, journalists, and creatives to express their perspectives, 
+                        report on campus events, and engage the academic community.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="news" id="news">
+        <h4>Latest News</h4>
+        <div class="news-container" id="newsContainer">
+            <div class="news-card">
+                <img src="../Images/COS/news1.jpg" alt="News Image 1">
+                <h5>Campus Clash Arrives at URSM</h5>
+                <p>The Campus Clash has arrived at URSM. The event is a celebration of the rich culture and traditions of the different colleges in the university...</p>
+                <a href="#">Read More</a>
+            </div>
+            <div class="news-card">
+                <img src="../Images/COS/news2.jpg" alt="News Image 2"> 
+                <h5>URSM NSTP Students Unite for Environmental Protection and Awareness 2025 Seminar</h5>
+                <p>First-year National Service Training Program (NSTP) students from the College of Engineering (COEng) and College of Science (COS)...</p>
+                <a href="#">Read More</a>
+            </div>
+        </div>
+        <div class="news-scrollbar" id="newsScrollbar">
+            <div class="news-scrollbar-handle" id="newsScrollbarHandle"></div>
+        </div>
+    </div>
+
+    <div class="faculty" id="faculty">
+        <div class="admin-title">FACULTY MEMBERS</div>
+        <div class="faculty-image"></div>
+    </div>
+
+    <footer class="header" id="contact">
+        <div class="footer">
+            <h4>CONTACT US</h4>
+            <div class="vl"></div>
+            <div class="footer" id="footerResp">
+                <div class="footer-section">
+                    <div class="footer-div">
+                        <div class="phone"></div>
+                        <p>  (02) 8539-99(50-56)</p>
+                    </div>
+                    <div class="footer-div">
+                        <div class="mail"></div>
+                        <a href="mailto:dirmorong@urs.edu.ph" class="nohighlight">  dirmorong@urs.edu.ph</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <div class="footer-div">
+                        <div class="site"></div>
+                        <a href="http://www.urs.edu.ph/contact-information/" target="_blank" class="nohighlight">  http://www.urs.edu.ph/contact-information/</a>
+                    </div>
+                    <div class="footer-div">
+                        <div class="location"></div>
+                        <a href="https://maps.app.goo.gl/8JMH7w9FQcbDLh288" target="_blank" class="nohighlight">  Morong, Rizal</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-section-end" align="right">
+                <p>UNIVERSITY OF RIZAL SYSTEM | Rizal, Philippines | © 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top">&#8593;</a>
+
+    <div id="courseModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2 id="modalCourseTitle">Course Title</h2>
+            <p id="modalCourseDescription">Course description goes here...</p>
+        </div>
+    </div>
+
+    <script>
+        var modal = document.getElementById("courseModal");
+
+        var btns = document.querySelectorAll(".open-modal-btn");
+
+        var span = document.getElementsByClassName("modal-close")[0];
+
+        var modalTitle = document.getElementById("modalCourseTitle");
+        var modalDescription = document.getElementById("modalCourseDescription");
+
+        const courseDetails = {
+            biology: {
+                title: "Bachelor of Science in Biology",
+                description: "The BS Biology major in Microbiology program at the University of Rizal System provides students with an in-depth understanding of the structure, function, and behavior of microorganisms. With a strong foundation in biological sciences, students engage in laboratory-based learning and research in areas such as immunology, microbial ecology, and biotechnology. Graduates are prepared for careers in healthcare, food and pharmaceutical industries, quality assurance, and laboratory diagnostics, or for pursuing further studies in medicine or related fields."
+            },
+            humanservices: {
+                title: "Bachelor of Science in Human Services",
+                description: "The BS Human Services program at URS is designed to develop professionals committed to improving the well-being of individuals, families, and communities. The curriculum combines theory and practical training in counseling, casework, social welfare, and community development. Graduates are equipped to work in government and non-government organizations, social welfare agencies, and outreach programs, or to pursue advanced studies in social work, psychology, or public administration."
+            },
+            psychology: {
+                title: "Bachelor of Science in Psychology",
+                description: "The BS Psychology program at the University of Rizal System offers students a comprehensive understanding of human behavior, mental processes, and psychological theories. The program emphasizes research, psychological assessment, and practical applications in various settings such as education, human resources, and clinical environments. Graduates are prepared for careers in counseling, HR, education, or further studies in clinical psychology, guidance and counseling, or other allied professions."
+            },
+            mathematics: {
+                title: "Bachelor of Science in Mathematics",
+                description: "The BS Mathematics program at the University of Rizal System's equips students with strong analytical and problem-solving skills through a rigorous curriculum that includes pure and applied mathematics. Courses cover calculus, algebra, statistics, and mathematical modeling, preparing students for careers in education, research, finance, data analysis, and information technology. The program also lays a solid foundation for those who wish to pursue graduate studies in mathematics or related fields."
+            },
+            computerscience: {
+                title: "Bachelor of Science in Computer Science",
+                description: "The BS Computer Science program at the University of Rizal System focuses on the design, development, and application of software and computer systems. Students gain skills in programming, algorithms, data structures, and emerging fields such as artificial intelligence, cybersecurity, and mobile app development. Graduates are prepared for careers in software engineering, systems analysis, IT consultancy, and other tech-driven roles, or for further study in advanced computing fields."
+            }
+        };
+
+        btns.forEach(function(btn) {
+            btn.onclick = function() {
+                const courseKey = this.getAttribute('data-course');
+                const details = courseDetails[courseKey];
+
+                if (details) {
+                    modalTitle.textContent = details.title;
+                    modalDescription.textContent = details.description;
+                } else {
+                    modalTitle.textContent = "Course Details";
+                    modalDescription.textContent = "Information for this course is not available yet.";
+                }
+
+                modal.style.display = "flex";
+            }
+        });
+
+        span.onclick = function() {
+            modal.classList.add("modal-close-animate");
+            setTimeout(function() {
+                modal.style.display = "none";
+                modal.classList.remove("modal-close-animate");
+            }, 300);
+        }
+
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.classList.add("modal-close-animate");
+                setTimeout(function() {
+                    modal.style.display = "none";
+                    modal.classList.remove("modal-close-animate");
+                }, 300);
+            }
+        }
+
+        // News Scrollbar Script
+        const newsContainer = document.getElementById('newsContainer');
+        const newsScrollbar = document.getElementById('newsScrollbar');
+        const newsScrollbarHandle = document.getElementById('newsScrollbarHandle');
+
+        let isDragging = false;
+        let startX;
+        let scrollLeftStart;
+
+        // Update handle size based on content overflow
+        function updateHandleSize() {
+            const scrollWidth = newsContainer.scrollWidth;
+            const clientWidth = newsContainer.clientWidth;
+            if (scrollWidth > clientWidth) {
+                const handleWidth = (clientWidth / scrollWidth) * 100;
+                newsScrollbarHandle.style.width = `${handleWidth}%`;
+                newsScrollbar.style.display = 'block'; // Show scrollbar if needed
+            } else {
+                 newsScrollbar.style.display = 'none'; // Hide scrollbar if not needed
+            }
+        }
+
+        // Update handle position based on container scroll
+        function updateHandlePosition() {
+             if (newsContainer.scrollWidth <= newsContainer.clientWidth) return; // No need if no scroll
+
+            const scrollPercentage = newsContainer.scrollLeft / (newsContainer.scrollWidth - newsContainer.clientWidth);
+            const handleLeft = scrollPercentage * (newsScrollbar.clientWidth - newsScrollbarHandle.offsetWidth);
+            newsScrollbarHandle.style.left = `${handleLeft}px`;
+        }
+
+        // --- Mouse Dragging Events for Handle ---
+        newsScrollbarHandle.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            startX = e.pageX - newsScrollbarHandle.offsetLeft;
+            scrollLeftStart = newsContainer.scrollLeft;
+            newsScrollbarHandle.style.cursor = 'grabbing';
+            document.body.style.userSelect = 'none'; // Prevent text selection during drag
+        });
+
+        document.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            e.preventDefault();
+            const x = e.pageX - newsScrollbar.getBoundingClientRect().left; // Position relative to scrollbar
+            const maxHandleLeft = newsScrollbar.clientWidth - newsScrollbarHandle.offsetWidth;
+            let handleLeft = x - (newsScrollbarHandle.offsetWidth / 2); // Center handle under cursor approximately
+
+            // Clamp handle position
+            handleLeft = Math.max(0, Math.min(maxHandleLeft, handleLeft));
+
+            // Calculate scroll percentage
+            const scrollPercentage = handleLeft / maxHandleLeft;
+
+            // Update container scroll position
+            newsContainer.scrollLeft = scrollPercentage * (newsContainer.scrollWidth - newsContainer.clientWidth);
+
+            // Direct update of handle position during drag for smoothness
+            // newsScrollbarHandle.style.left = `${handleLeft}px`; // updateHandlePosition handles this
+        });
+
+        document.addEventListener('mouseup', () => {
+            if (isDragging) {
+                isDragging = false;
+                newsScrollbarHandle.style.cursor = 'grab';
+                 document.body.style.userSelect = ''; // Re-enable text selection
+            }
+        });
+
+         // --- Click on Scrollbar Track ---
+         newsScrollbar.addEventListener('click', (e) => {
+             if (e.target === newsScrollbarHandle) return; // Ignore clicks on the handle itself
+
+             const rect = newsScrollbar.getBoundingClientRect();
+             const clickX = e.clientX - rect.left; // Click position within the scrollbar
+             const handleWidth = newsScrollbarHandle.offsetWidth;
+             const trackWidth = newsScrollbar.clientWidth;
+
+             // Calculate desired scroll percentage based on click, centering handle
+             let scrollPercentage = (clickX - handleWidth / 2) / (trackWidth - handleWidth);
+             scrollPercentage = Math.max(0, Math.min(1, scrollPercentage)); // Clamp between 0 and 1
+
+             newsContainer.scrollLeft = scrollPercentage * (newsContainer.scrollWidth - newsContainer.clientWidth);
+         });
+
+
+        // --- Update on container scroll (e.g., mouse wheel, touch) ---
+        newsContainer.addEventListener('scroll', updateHandlePosition);
+
+        // --- Initial setup ---
+        window.addEventListener('load', () => {
+             updateHandleSize();
+             updateHandlePosition();
+        });
+        window.addEventListener('resize', () => { // Recalculate on resize
+             updateHandleSize();
+             updateHandlePosition();
+        });
+
+        // Call initially in case content loads after script runs
+        updateHandleSize();
+        updateHandlePosition();
+
+    </script>
+
+    <script type="text/javascript" src="../resp.js"></script>
+
+</body>
+
+</html>
